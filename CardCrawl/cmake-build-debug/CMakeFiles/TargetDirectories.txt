@@ -1,0 +1,3 @@
+C:/Users/faisa/CLionProjects/CardCrawl/cmake-build-debug/CMakeFiles/CardCrawl_.dir
+C:/Users/faisa/CLionProjects/CardCrawl/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/faisa/CLionProjects/CardCrawl/cmake-build-debug/CMakeFiles/rebuild_cache.dir

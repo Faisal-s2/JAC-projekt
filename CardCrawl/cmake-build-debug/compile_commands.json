@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/faisa/CLionProjects/CardCrawl/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\gcc.exe -g -fdiagnostics-color=always -o CMakeFiles\\CardCrawl_.dir\\main.c.obj -c C:\\Users\\faisa\\CLionProjects\\CardCrawl\\main.c",
+  "file": "C:/Users/faisa/CLionProjects/CardCrawl/main.c",
+  "output": "C:/Users/faisa/CLionProjects/CardCrawl/cmake-build-debug/CMakeFiles/CardCrawl_.dir/main.c.obj"
+}
+]

@@ -1,0 +1,27 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/faisa/CLionProjects/CardCrawl/cmake-build-debug",
+	"dir-cur-src" : "C:/Users/faisa/CLionProjects/CardCrawl",
+	"dir-top-bld" : "C:/Users/faisa/CLionProjects/CardCrawl/cmake-build-debug",
+	"dir-top-src" : "C:/Users/faisa/CLionProjects/CardCrawl",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/faisa/CLionProjects/CardCrawl/cmake-build-debug/CMakeFiles/CardCrawl_.dir",
+	"sources" : 
+	{
+		"CMakeFiles/CardCrawl_.dir/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/faisa/CLionProjects/CardCrawl/main.cpp"
+		}
+	}
+}
